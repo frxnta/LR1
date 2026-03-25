@@ -1,0 +1,1 @@
+﻿C: \Users\gforz\source\repos\prac1\prac1.sln
