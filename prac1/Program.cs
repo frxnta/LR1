@@ -1,1 +1,6 @@
-﻿C: \Users\gforz\source\repos\prac1\prac1.sln
+﻿public class Izdelie
+{
+    public string Name;
+    public string Shifr;
+    public int Kolvo;
+}
